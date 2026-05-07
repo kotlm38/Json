@@ -1,0 +1,8 @@
+.vs/
+x64/
+coverage/
+packages/
+*.user
+*.suo
+*.aps
+LastCoverageResults.log
